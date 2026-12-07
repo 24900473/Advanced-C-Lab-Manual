@@ -1,63 +1,70 @@
-EXP NO:16 C PROGRAM TO SEARCH A GIVEN ELEMENT IN THE GIVEN LINKED LIST.
-Aim:
+## EXP NO:16 C PROGRAM TO SEARCH A GIVEN ELEMENT IN THE GIVEN LINKED LIST.
+## Aim:
 To write a C program to search a given element in the given linked list.
 
-Algorithm:
+## Algorithm:
 1.	Define the structure for a node in a linked list.
 2.	Define the search function to find a specific character in the linked list.
 3.	Initialize the head of the linked list as needed.
 4.	Call the search function and perform other linked list operations as needed.
  
-Program:
+## Program:
+
 ```
 struct Node{
-    float data; 
+    int data; 
     struct Node *next;
 }*head;
 
-void search(float data)
+void search(int data)
 {
-    struct Node *current=head;
-    int count=1;
-    int flag=0;
-    while(current!=NULL)
-    {
-        if(current->data==data)
-        {
-            printf("item %.2f found at location %d",current->data,count);
-            flag++;
-        }
-        count++;
-        current=current->next;
-    }
-    if(flag==0)
-    {
-        printf("Item not found");
-    }
+ 
+ struct Node*temp=head;
+ int flag=0;
+ int i=0;
+ while(temp->data!=data)
+ {
+     i++;
+     if(temp->next!=NULL)
+     temp=temp->next;
+     else break;
+     
+ }
+ if(temp->data==data)
+ {
+     printf("item %d found at location %d",data,i+1);
+     flag=1;
+ }
+ if(flag==0)
+ {
+     printf("Item not found");
+ }
+ 
+    
 }
 ```
 
-Output:
+## Output:
 
-<img width="831" height="474" alt="image" src="https://github.com/user-attachments/assets/ef38c963-1fec-47be-9f94-1594eb9f5352" />
-
-
+<img width="772" height="528" alt="image" src="https://github.com/user-attachments/assets/e8fc4762-b488-44d2-8477-65e3ae5102d8" />
 
 
-Result:
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
-EXP NO:17  PROGRAM TO INSERT A NODE IN A LINKED LIST.
-Aim:
+## Result:
+Thus, the program to search a given element in the given linked list is verified successfully.
+
+
+
+ 
+## EXP NO:17  PROGRAM TO INSERT A NODE IN A LINKED LIST.
+## Aim:
 To write a C program to insert a node in a linked list.
-Algorithm:
+## Algorithm:
 1.	Define the structure for a node in a linked list
 2.	Define the insert function to insert a new node with character data at the end of the linked list.
 3.	Initialize the head of the linked list as needed.
 4.	Call the insert function and perform other linked list operations as needed.
  
-Program:
-
+## Program:
 ```
 struct Node{
     int data; 
@@ -67,144 +74,142 @@ struct Node{
 
 void insert(int data)
 {
-    struct Node *nnode;
-    nnode=(struct Node*)malloc(sizeof(struct Node));
-    nnode->data=data;
-    nnode->next=NULL;
-    
-    struct Node *current=head;
-    if(head==NULL)
-    {
-        head=nnode;
-        return;
+    struct Node* n=(struct Node*)malloc(sizeof(struct Node));
+    struct Node* temp=head;
+    n->data=data;
+    n->next=NULL;
+    if(head==NULL){
+        
+        head=n;
+    }else{
+        while(temp->next!=NULL){
+            temp=temp->next;
+        }
+        temp->next=n;
+        
     }
-    while(current->next!=NULL)
-    {
-        current=current->next;
-    }
-    current->next=nnode;
-    
 }
+
 ```
 
-Output:
+## Output:
+<img width="371" height="527" alt="image" src="https://github.com/user-attachments/assets/28e6a7f2-e040-4aa9-b74e-bcdada689ce7" />
 
-<img width="383" height="525" alt="image" src="https://github.com/user-attachments/assets/d1b54640-fcee-4a2c-b824-995052a2673b" />
 
 
  
-Result:
+## Result:
+Thus, the program to insert a node in a linked list is verified successfully.
 
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
 
-EXP NO:18 C PROGRAM TO TRAVERSE A DOUBLY LINKED LIST
-Aim:
+ 
+## EXP NO:18 C PROGRAM TO TRAVERSE A DOUBLY LINKED LIST
+## Aim:
 To write a C program to traverse a doubly linked list.
 
-Algorithm:
+## Algorithm:
 1.	Initialize a temporary pointer (temp) to the head of the list.
 2.	Use a while loop to traverse the list until the end (temp == NULL) is reached.
 3.	Inside the loop, print the data of the current node.
 4.	Move to the next node by updating the temp pointer to point to the next node (temp = temp->next).
  
-Program:
+## Program:
 
 ```
 struct Node
 {
-    int data;
     struct Node *prev;
     struct Node *next;
+    int data;
 }*head;
 
 void display()
 {
-    struct Node *temp=head;
+    struct Node* temp=head;
     while(temp!=NULL)
     {
         printf("%d\n",temp->data);
         temp=temp->next;
     }
+    
 }
+
 ```
 
-Output:
-
-<img width="376" height="494" alt="image" src="https://github.com/user-attachments/assets/e5cb2a41-c9ab-43e7-8d57-a18f739887ce" />
-
+## Output:
+<img width="408" height="488" alt="image" src="https://github.com/user-attachments/assets/d6c596c3-3254-4b9f-a439-09d92e5a870c" />
 
 
-Result:
 
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+## Result:
+Thus, the program to traverse a doubly linked list is verified successfully. 
 
-EXP NO:19 C PROGRAM TO INSERT AN ELEMENT IN DOUBLY LINKED LIST
-Aim:
+
+
+
+## EXP NO:19 C PROGRAM TO INSERT AN ELEMENT IN DOUBLY LINKED LIST
+## Aim:
 To write a C program to insert an element in doubly linked list
 
-Algorithm:
+## Algorithm:
 1.	Create a new node (newNode) and allocate memory for it.
 2.	Set the data of the new node to the provided value.
 3.	If the list is empty, set the new node as the head.
 4.	If the list is not empty, traverse the list to find the last node.
 5.	Set the new node's prev pointer to the last node and update the last node's next pointer to the new node.
  
-Program:
-
+## Program:
 ```
-struct Node{
-    char data; 
+struct Node
+{
+    struct Node *prev;
     struct Node *next;
+    float data;
 }*head;
 
-
-void insert(char data)
+void insert(float data)
 {
-    struct Node *nnode;
-    nnode=(struct Node *)malloc(sizeof(struct Node));
-    nnode->data=data;
-    nnode->next=NULL;
-    
-    struct Node *current=head;
-    if(head==NULL)
-    {
-        head=nnode;
+    struct Node* n=(struct Node*)malloc(sizeof(struct Node));
+    struct Node* temp=head;
+    n->data=data;
+    n->next=NULL;
+    if(head==NULL){
+        head=n;
+        return;
     }
-    else
-    {
-        while(current->next!=NULL)
-        {
-            current=current->next;
-        }
-        current->next=nnode;
+    while(temp->next!=NULL){
+        temp=temp->next;
     }
+    temp->next=n;
     
     
 }
+
+
 ```
 
-Output:
+## Output:
 
-<img width="399" height="467" alt="image" src="https://github.com/user-attachments/assets/a67671ea-5a2d-4b62-9383-482554f8d6d4" />
+<img width="520" height="532" alt="image" src="https://github.com/user-attachments/assets/cd08ad8e-87fd-488d-a1ff-ea631585acc1" />
 
 
 
-Result:
-
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
-
-EXP NO:20 C FUNCTION TO DELETE A GIVEN ELEMENT IN THE GIVEN LINKED LIST
+## Result:
+Thus, the program to insert an element in doubly linked list is verified successfully.
 
 
 
 
-Aim:
+
+## EXP NO:20 C FUNCTION TO DELETE A GIVEN ELEMENT IN THE GIVEN LINKED LIST
+
+
+
+
+## Aim:
 To write a C function that deletes a given element from a linked list.
 
-Algorithm:
+## Algorithm:
 1.	Check if the Linked List is Empty:
 o	If the head of the linked list is NULL, print a message indicating the list is empty and exit the function.
 2.	Traverse the Linked List:
@@ -223,53 +228,95 @@ o	If the element is not found in any node, print a message indicating the elemen
 6.	End the Function.
 
 
-Program:
+## Program:
 
 ```
-struct Node{
+
+struct Node
+{
     int data; 
-    struct Node *prev;
     struct Node *next;
 }*head;
-void delete()
+void display()
 {
-    if(head!=0)
+    struct Node* temp=head;
+    while(temp!=NULL)
     {
-        printf("node deleted\n");
-        head=head->next;
-    }
-    else
-    {
-        printf("UNDERFLOW\n");
+        printf("%d ",temp->data);
+        temp=temp->next;
     }
 }
+void insert(int data)
+{
+    struct Node* temp=head;
+    struct Node* ptr=(struct Node*)malloc(sizeof(struct Node));
+    ptr->data=data;
+    ptr->next=NULL;
+    if(head==NULL)
+    {
+        head=ptr;
+    }else
+ {
+        while(temp->next!=NULL)        {
+            temp=temp->next;
+        }
+        temp->next=ptr;
+    }
+}
+void search(int data)
+{
+    int i=1;
+    struct Node* temp=head;
+    if(head==NULL)
+    {
+        printf("Elements not found");
+    }else
+    {
+        while(temp!=NULL)
+        {
+            
+            if(temp->data==data)
+            {
+                printf("item %d found at location %d\n",data,i);
+                return;
+            }
+            i++;
+            temp=temp->next;
+        }
+        printf("Item not found\n");
+    }
+}
+void delete()
+{
+    struct Node* temp=head;
+    if(head==NULL)
+    {
+        printf("UNDERFLOW");
+    }else
+    {
+        head=head->next;
+        free(temp);
+        printf("Node deleted\n");
+    }
+    
+}
+
+
 ```
 
-Output:
+## Output:
 
-<img width="481" height="677" alt="image" src="https://github.com/user-attachments/assets/12b33336-b4e5-4276-bd2c-794e43f92ab9" />
-
-
-
-
-
-
-Result:
-
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+<img width="790" height="635" alt="image" src="https://github.com/user-attachments/assets/2654c0a6-98a9-4df1-ab5f-7be62c91fb36" />
 
 
 
 
 
 
+## Result:
+Thus, the function that deletes a given element from a linked list is verified successfully.
 
 
 
-
-
-
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
- 
+## Result:
+Thus, the program to search a given element in the given linked list is verified successfully.
