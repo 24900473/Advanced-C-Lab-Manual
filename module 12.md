@@ -1,8 +1,10 @@
-EXP NO 26: C PROGRAM TO DISPLAY STACK ELEMENTS USING LINKED LIST.
-Aim:
+
+
+## EXP NO 26: C PROGRAM TO DISPLAY STACK ELEMENTS USING LINKED LIST.
+## Aim:
 To write a C program to display stack elements using linked list.
 
-Algorithm:
+## Algorithm:
 1.	Define a structure Node with two members: data to store the integer value and next to point to the next node in the linked list.
 2.	Declare a global variable head representing the starting node of the linked list.
 3.	Define a function display to print the elements of the linked list.
@@ -11,8 +13,7 @@ Algorithm:
 6.	Print the data of the current node.
 7.	Move to the next node using the next pointer.
  
-Program:
-
+## Program:
 ```
 struct Node   
 {  
@@ -30,29 +31,30 @@ void display()
 }
 ```
 
-Output:
+## Output:
 
-<img width="424" height="469" alt="image" src="https://github.com/user-attachments/assets/e2455ce6-7000-40ff-b8dc-4463a05dd5ae" />
-
-
-Result:
-
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+<img width="513" height="578" alt="image" src="https://github.com/user-attachments/assets/5cedbe46-9c3c-4909-8a02-17b654e97973" />
 
 
-EXP.NO 27: C PROGRAM TO POP AN ELEMENT FROM THE GIVEN STACK USING 
+
+## Result:
+Thus, the program to display stack elements using linked list is verified successfully. 
+
+
+
+## EXP.NO 27: C PROGRAM TO POP AN ELEMENT FROM THE GIVEN STACK USING 
 LINKED LIST.
-Aim:
+## Aim:
 To write a C program to pop an element from the given stack using liked list.
 
-Algorithm:
+## Algorithm:
 1.	Check for Empty Stack
 2.	If head is equal to NULL, Print "Stack is empty."
 3.	Else Proceed to the next step.
 4.	Set head to point to the next node in the stack.
  
-Program:
+## Program:
+
 ```
 struct Node   
 {  
@@ -72,26 +74,26 @@ void pop()
 }
 ```
 
-Output:
+## Output:
+<img width="1132" height="607" alt="image" src="https://github.com/user-attachments/assets/9b5e18cf-0029-40c3-92fd-31f91703982a" />
 
-<img width="1059" height="599" alt="image" src="https://github.com/user-attachments/assets/1b03ec2c-ab4d-40d6-98ef-bddda0419d7f" />
 
 
-Result:
+## Result:
+Thus, the program to pop an element from the given stack using liked list is verified successfully.
 
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
-EXP NO:28 C PROGRAM TO DISPLAY QUEUE ELEMENTS USING LINKED LIST.
-Aim:
+  
+## EXP NO:28 C PROGRAM TO DISPLAY QUEUE ELEMENTS USING LINKED LIST.
+## Aim:
 To write a C program to display queue elements using linked list.
-Algorithm:
+## Algorithm:
 1.	Check if Queue is Empty
 2.	Display Queue Elements
 3.	Print the data of the current node pointed to by front
 4.	Update front to point to the next node.
 5.	End the display function.
  
-Program:
+## Program:
 
 ```
 struct Node
@@ -119,23 +121,20 @@ void display()
 }
 ```
 
-Output:
+## Output:
 
-<img width="544" height="524" alt="image" src="https://github.com/user-attachments/assets/8c94d797-49ff-4eea-ac55-31cc69b6c68e" />
+<img width="600" height="572" alt="image" src="https://github.com/user-attachments/assets/57d3c755-86cc-4818-abe3-65e6293374a9" />
 
 
-Result:
+## Result:
+Thus, the program to display queue elements using linked list is verified successfully.
 
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+## EXP NO:29 C PROGRAM TO INSERT ELEMENTS IN QUEUE USING LINKED LIST
 
- 
-EXP NO:29 C PROGRAM TO INSERT ELEMENTS IN QUEUE USING LINKED LIST
-
-Aim:
+## Aim:
 To write a C program to insert elements in queue using linked list
 
-Algorithm:
+## Algorithm:
 1.	Allocate Memory for New Node
 2.	Set Data and Next Pointer
 3.	Check if Queue is Empty
@@ -143,7 +142,7 @@ Algorithm:
 5.	Set the next pointer of the current rear to point to the new node p.
 6.	End of Enqueue Operation
  
-Program:
+## Program:
 
 ```
 struct Node
@@ -169,32 +168,30 @@ void enqueue(int data)
 }
 ```
 
-Output:
+## Output:
 
-<img width="542" height="518" alt="image" src="https://github.com/user-attachments/assets/115f1ef8-40d7-404a-a7be-183642ce15de" />
-
-
-Result:
-
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+<img width="605" height="578" alt="image" src="https://github.com/user-attachments/assets/745224f6-4d11-4e38-9815-0883967531de" />
 
 
-EXP NO:30 C FUNCTION TO FIND THE PEEK OF QUEUE USING LINKED LIST.
+## Result:
+Thus, the program to insert elements in queue using linked list is verified successfully.
 
 
-Aim:
+## EXP NO:30 C FUNCTION TO FIND THE PEEK OF QUEUE USING LINKED LIST.
+
+
+## Aim:
 
 The aim of this function is to retrieve the "peek" (the front element) of a queue implemented using a linked list
 
-Algorithm:
+## Algorithm:
 
 1.	Check if the queue is empty:
 o	If the queue is empty (i.e., the front pointer is NULL), return an error or a message indicating that the queue is empty.
 2.	Access the front element:
 o	If the queue is not empty, return the data stored in the front node of the linked list (i.e., the element at the head of the queue).
 
-Program:
+## Program:
 
 ```
 struct Node
@@ -215,20 +212,13 @@ void peek()
 }
 ```
 
-Output:
-
-<img width="433" height="546" alt="image" src="https://github.com/user-attachments/assets/f8cf2f83-7b33-4f63-915f-d0ee5353213e" />
-
-
-
-
-Result:
-
-
-Thus, the program has been verified successfully.
-All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+## Output:
+<img width="482" height="601" alt="image" src="https://github.com/user-attachments/assets/d8b7336f-929c-4e22-8cc1-1dc0dee7d07d" />
 
 
 
 
+## Result:
+
+Thus, the program to retrieve the "peek" (the front element) of a queue implemented using a linked list is verified successfully.
 
